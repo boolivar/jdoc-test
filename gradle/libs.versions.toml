@@ -34,7 +34,7 @@ spock-core = { module = "org.spockframework:spock-core", version.ref = "spock" }
 
 [versions]
 assertj = "3.27.7"
-axionRelease = "1.21.4"
+axionRelease = "1.21.5"
 bytebuddy = "1.18.17"
 checkstyle = "14.3.0"
 commons-io = "2.22.0"
